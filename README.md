@@ -1,5 +1,7 @@
 # Global Energy Transition Dashboard
 
+![Dashboard](screenshot.png)
+
 An interactive dashboard about how clean the world's electricity is, built with Python, Pandas, Plotly and Dash.
 I made it as a homework project in my Master's in Data Science in Business at Yerevan State University.
 
